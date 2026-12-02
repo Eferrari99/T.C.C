@@ -133,7 +133,6 @@
     "photoUrl": "",
     "createdAt": "2026-11-17T13:12:13.917Z"
   },
-  
   {
     "id": "usr_a9a42c3a-4836-4c49-94be-921f74e17c5a",
     "name": ";udiç",
@@ -159,5 +158,31 @@
     "provider": "local",
     "photoUrl": "",
     "createdAt": "2026-11-18T17:55:41.640Z"
+  },
+  {
+    "id": "usr_e4c68580-f8b8-4080-8eca-c0237ef7d01b",
+    "name": "Lais simoneto",
+    "birthDate": "2003-02-12",
+    "cpf": "12213171271",
+    "phone": "19 989988821",
+    "address": "13467708 n1746",
+    "email": "laistech@gmail.com",
+    "passwordHash": "$2a$10$9tJb7J1MLmtEN1RjG2yEsuxdYfGVm9J9533T5WtAgN1YK7mnpnkqK",
+    "provider": "local",
+    "photoUrl": "/uploads/1039d341-d554-4e13-9f1e-38c1ca79e5fe.jpg",
+    "createdAt": "2026-11-19T12:40:45.241Z"
+  },
+  {
+    "id": "usr_90d34890-8056-40f3-9cf8-33e239039fbd",
+    "name": "lais",
+    "birthDate": "2002-12-27",
+    "cpf": "21999818277",
+    "phone": "19 98889 9888",
+    "address": "13467708 n1746",
+    "email": "laisss@gmail.com",
+    "passwordHash": "$2a$10$s1HVxo.PYkA9.0mOwWRLLuI1D/N7rlTUJF0Si0qsPq9GlHPnNgX16",
+    "provider": "local",
+    "photoUrl": "/uploads/714967f2-efe6-49de-b514-e6cad39cd153.jpg",
+    "createdAt": "2026-11-19T15:01:29.264Z"
   }
 ]

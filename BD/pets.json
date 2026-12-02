@@ -154,5 +154,31 @@
     "comorbidities": "a",
     "photoUrl": "/uploads/87bb0a4e-4f16-4c56-93f5-6dc058f8acc4.jpg",
     "createdAt": "2026-11-17T14:45:30.479Z"
+  },
+  {
+    "id": "pet_c9615f1f-2ebc-4b3c-bd42-35394759bd6b",
+    "userId": "usr_e4c68580-f8b8-4080-8eca-c0237ef7d01b",
+    "name": "Jade",
+    "sex": "feminino",
+    "species": "Cão",
+    "breed": "shitsu",
+    "age": 9,
+    "weight": 11,
+    "comorbidities": "",
+    "photoUrl": "/uploads/34cd95ef-4308-439e-858d-db510a23e77f.jpg",
+    "createdAt": "2026-11-19T12:41:58.190Z"
+  },
+  {
+    "id": "pet_e809c754-4109-4d30-8401-8316dca60f09",
+    "userId": "usr_90d34890-8056-40f3-9cf8-33e239039fbd",
+    "name": "jade",
+    "sex": "feminino",
+    "species": "cachorro",
+    "breed": "shitsu",
+    "age": 4,
+    "weight": 7,
+    "comorbidities": "",
+    "photoUrl": "/uploads/659b2aa2-f8ad-4930-a796-ce1018975715.jpg",
+    "createdAt": "2026-11-19T15:02:31.814Z"
   }
 ]
